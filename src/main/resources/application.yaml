@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: amigos-peludos
+  profiles:
+    active: dev
+
+server:
+  port: 8080
+
+jwt:
+  secret: 898702b2b105fdd38a94dc9a5a65acefcf26dd7941ea1ea0b7e285d4e2ee6424
+  expiration: 86400000
